@@ -17,3 +17,5 @@ Copies files or directories.
 Moves or renames files and directories.
 ## cat
 Displaysd the contents of a file.
+## git add
+stages changes so they are ready to be committed.
