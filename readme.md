@@ -15,3 +15,5 @@ Remove files or directories.
 Copies files or directories.
 ## mv
 Moves or renames files and directories.
+## cat
+Displaysd the contents of a file.
