@@ -27,3 +27,5 @@ Shows the current state of the working directory and staging area.
 Shows the commit history of the repository.
 ## git branch
 Lists, creates, or deletes branches.
+## git checkout
+Switches branches or restores files in the working directory.
