@@ -21,3 +21,5 @@ Displaysd the contents of a file.
 stages changes so they are ready to be committed.
 ## git commit
 Records staged changes in the repository with a message.
+## git status
+Shows the current state of the working directory and staging area.
