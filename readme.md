@@ -7,3 +7,5 @@ Changes the current directory.
 Prints the current working directory.
 ## mkdir
 Creates a new directory.
+## touch
+Creates an empty file or updates the timestamp of an existing file.
