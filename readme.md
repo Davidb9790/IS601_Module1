@@ -19,3 +19,5 @@ Moves or renames files and directories.
 Displaysd the contents of a file.
 ## git add
 stages changes so they are ready to be committed.
+## git commit
+Records staged changes in the repository with a message.
