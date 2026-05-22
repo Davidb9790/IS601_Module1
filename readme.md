@@ -11,3 +11,5 @@ Creates a new directory.
 Creates an empty file or updates the timestamp of an existing file.
 ## rm
 Remove files or directories.
+## cp
+Copies files or directories.
