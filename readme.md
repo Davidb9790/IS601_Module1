@@ -13,3 +13,5 @@ Creates an empty file or updates the timestamp of an existing file.
 Remove files or directories.
 ## cp
 Copies files or directories.
+## mv
+Moves or renames files and directories.
