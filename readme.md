@@ -9,3 +9,5 @@ Prints the current working directory.
 Creates a new directory.
 ## touch
 Creates an empty file or updates the timestamp of an existing file.
+## rm
+Remove files or directories.
