@@ -5,3 +5,5 @@ List files and directories in the current directory.
 Changes the current directory.
 ## pwd
 Prints the current working directory.
+## mkdir
+Creates a new directory.
