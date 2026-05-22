@@ -3,3 +3,5 @@
 List files and directories in the current directory.
 ## cd
 Changes the current directory.
+## pwd
+Prints the current working directory.
