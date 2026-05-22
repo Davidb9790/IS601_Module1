@@ -23,3 +23,5 @@ stages changes so they are ready to be committed.
 Records staged changes in the repository with a message.
 ## git status
 Shows the current state of the working directory and staging area.
+## git log
+Shows the commit history of the repository.
